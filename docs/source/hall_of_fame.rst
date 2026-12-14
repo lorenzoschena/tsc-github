@@ -8,7 +8,7 @@ your name under the current year.
 TSC 2026/2027
 ~~~~~~~~~~~~~
 
-.. _past-contributors:
+- Edward van Klaveren
 
 TSC 2025/2026
 ~~~~~~~~~~~~~
