@@ -8,6 +8,11 @@ your name under the current year.
 TSC 2026/2027
 ~~~~~~~~~~~~~
 
+- Samuele Bosio
+- Edward van Klaveren
+- Balazs Szabo
+- Tristan Montagnier
+
 .. _past-contributors:
 
 TSC 2025/2026
