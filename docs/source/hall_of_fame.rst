@@ -7,6 +7,7 @@ your name under the current year.
 
 TSC 2026/2027
 ~~~~~~~~~~~~~
+- Balazs Szabo
 
 .. _past-contributors:
 
