@@ -19,3 +19,7 @@ TSC 2025/2026
 - Ricardo Rodrigues
 - Marek Belda
 - Davide Reviglio
+- Samuele Bosio
+- Edward van Klaveren
+- Balazs Szabo
+- Tristan Montagnier
